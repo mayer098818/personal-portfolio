@@ -6,20 +6,19 @@ const socialLinks = [
   {
     icon: Mail,
     label: 'Email',
-    href: 'mailto:alex@example.com',
-    username: 'alex@example.com'
+    username: 'mayer098818@gmail.com'
   },
   {
     icon: Linkedin,
     label: 'LinkedIn',
-    href: 'https://linkedin.com',
-    username: 'alexmorgan'
+    href: 'http://linkedin.com/in/xiaolu-wei-6bb3303a5',
+    username: 'May'
   },
   {
     icon: Github,
     label: 'GitHub',
-    href: 'https://github.com',
-    username: 'alexmorgan'
+    href: 'https://github.com/mayer098818',
+    username: 'May'
   }
 ]
 

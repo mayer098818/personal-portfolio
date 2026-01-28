@@ -9,11 +9,8 @@ import TimelineDot from '@mui/lab/TimelineDot'
 import { Briefcase, BookOpenText } from 'lucide-react'
 export default function CustomizedTimeline() {
   const items = [
-    { time: '2019-present', icons: <Briefcase size={20} />, content: { title: 'Technology Consultant', des: 'Full-stack Web Development, GenAI/LLM, Project Management, Business Development' } },
-    { time: '2016-2019', icons: <Briefcase />, content: { title: 'Technology Consultant', des: 'Full-stack Web Development, GenAI/LLM, Project Management, Business Development' } },
-    { time: '2019-present', icons: <Briefcase />, content: { title: 'Technology Consultant', des: 'Full-stack Web Development, GenAI/LLM, Project Management, Business Development' } },
-    { time: '2019-present', icons: <BookOpenText />, content: { title: 'Technology Consultant', des: 'Full-stack Web Development, GenAI/LLM, Project Management, Business Development' } },
-    { time: '2019-present', icons: <BookOpenText />, content: { title: 'Technology Consultant', des: 'Full-stack Web Development, GenAI/LLM, Project Management, Business Development' } }
+    { time: '2023-present', icons: <Briefcase size={20} />, content: { title: 'Frontend Developer', des: 'Building responsive web interfaces with React, TypeScript, and modern CSS. Optimizing performance, state management, and user experience.' } },
+    { time: '2022-2023', icons: <Briefcase size={20} />, content: { title: 'Frontend Intern', des: 'Assisted in building and maintaining frontend features using Vue and JavaScript, collaborating with the team to implement UI components and fix bugs.' } }
   ]
   return (
     <>

@@ -1,11 +1,11 @@
 import { Card, CardContent } from '@/components/ui/card'
-import { Atom, Users, Book, Settings, Link } from 'lucide-react'
+import { Atom, Users, Book, Settings, Link, MonitorSmartphone } from 'lucide-react'
 const Expertise = () => {
   const expertise = [
     {
       icon: Atom,
-      title: 'Frameworks',
-      description: 'Building scalable, component-driven web applications using React and Angular (14+).'
+      title: 'Frameworks and Libraries',
+      description: 'Building scalable, component-driven web applications using React, Vue, Redux, MUI, Ant Design, React Hook Form.'
     },
 
     {
@@ -16,12 +16,17 @@ const Expertise = () => {
     {
       icon: Settings,
       title: 'Tooling',
-      description: 'Experienced with modern build tools like Webpack, NPM, Git, and Angular CLI for streamlined development.'
+      description: 'Experienced with modern build tools like Webpack, NPM, Git for streamlined development.'
     },
     {
       icon: Link,
       title: 'API & Data',
-      description: 'Integrating and managing data efficiently through RESTful APIs, RxJS, and React Query.'
+      description: 'Integrating and managing data efficiently through RESTful APIs and React Query.'
+    },
+    {
+      icon: MonitorSmartphone,
+      title: 'Testing',
+      description: 'Implementing robust testing strategies using Jest and React Testing Library to ensure code quality.'
     },
     {
       icon: Users,
