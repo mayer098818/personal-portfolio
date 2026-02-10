@@ -1,25 +1,14 @@
 import { Card, CardContent } from '@/components/ui/card'
-import mock02 from '../assets/images/mock02.png'
-import mock03 from '../assets/images/mock03.png'
-import mock10 from '../assets/images/mock10.png'
+import bg from '../assets/images/bg1.png'
 function Projects() {
   const projects = [
-    { url: 'https://www.filmate.club/', alt: 'thumbnail', tags: ['Next.js', 'TypeScript', 'Stripe', 'PostgreSQL'], imgUrl: mock10, title: 'Filmate AI', description: 'Developed movie finder app with semantic search and sentiment analysis using OpenAI GPT-3.5 Turbo, Qdrant, React, and Flask.' },
     {
-      url: 'https://yujisatojr.itch.io/highspeedchase',
-      tags: ['Next.js', 'TypeScript', 'Stripe', 'PostgreSQL'],
-      alt: 'thumbnail',
-      imgUrl: mock02,
-      title: 'Filmate AI2',
-      description: 'Developed movie finder app with semantic search and sentiment analysis using OpenAI GPT-3.5 Turbo, Qdrant, React, and Flask.'
-    },
-    {
-      url: 'https://yujisatojr.itch.io/highspeedchase',
-      alt: 'thumbnail',
-      tags: ['Next.js', 'TypeScript', 'Stripe', 'PostgreSQL'],
-      imgUrl: mock03,
-      title: 'Filmate AI3',
-      description: 'Developed movie finder app with semantic search and sentiment analysis using OpenAI GPT-3.5 Turbo, Qdrant, React, and Flask.'
+      url: 'https://world-oasis-vzuz.vercel.app/',
+      alt: 'world-oasis',
+      tags: ['React.js', 'StyledComponnet', 'React Query', 'ECharts'],
+      imgUrl: bg,
+      title: 'World-oasis management system',
+      description: 'A management system for the World-oasis project, helping the stuff to manage their work and check in and out.'
     }
   ]
   return (
